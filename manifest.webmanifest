@@ -1,0 +1,18 @@
+{
+  "name": "Dompet — personal finance tracker",
+  "short_name": "Dompet",
+  "description": "Track income and expenses, see where the money went, and keep spending inside category budgets. Works offline.",
+  "start_url": "./index.html",
+  "scope": ".",
+  "display": "standalone",
+  "theme_color": "#0f766e",
+  "background_color": "#f6f7f9",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
